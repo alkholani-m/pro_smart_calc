@@ -1,0 +1,39 @@
+name: pro_smart_calc
+description: Pro Scientific & Smart Calculator with Unit Converter, Programmer Mode, and Vault.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # إدارة الحالة
+  provider: ^6.1.2
+
+  # تحليل المعادلات الرياضية المعقدة والأقواس المتداخلة
+  math_expressions: ^2.6.0
+
+  # الحفظ المحلي للسجل والثيمات والخزنة
+  shared_preferences: ^2.3.3
+
+  # تنسيق الأرقام والتواريخ
+  intl: ^0.20.3
+
+  # الاتصال بواجهة GitHub Releases API لفحص التحديثات
+  http: ^1.2.2
+
+  # فتح رابط التحديث أو التنزيل المباشر في المتصفح/النظام بأمان
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
